@@ -1,6 +1,8 @@
 #ifndef DHT11_H
 #define DHT11_H
 
+//#include "stm32f1xx.h"
+//#include "stm32f2xx.h"
 #include "stm32f4xx.h"
 #include <stdint.h>
 
